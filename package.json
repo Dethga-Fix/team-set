@@ -1,0 +1,37 @@
+{
+  "name": "team-set",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "build": "webpack --mode production",
+    "start": "http-server dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dethga-Fix/team-set.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Dethga-Fix/team-set/issues"
+  },
+  "homepage": "https://github.com/Dethga-Fix/team-set#readme",
+  "devDependencies": {
+    "@babel/cli": "^8.0.1",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "css-loader": "^7.1.4",
+    "html-webpack-plugin": "^5.6.7",
+    "http-server": "^14.1.1",
+    "jest": "^30.4.2",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
